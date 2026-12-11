@@ -65,7 +65,7 @@ Aplikasi **To Do List / Task Management** berbasis arsitektur **MVC** menggunaka
    ```bash
    php artisan migrate --seed
    ```
-   > Akun demo dari seeder: `luthfan@example.com` / `password` (atau daftar akun baru di `/register`).
+   >(atau daftar akun baru di `/register`).
 5. Jalankan server Laravel:
    ```bash
    php artisan serve

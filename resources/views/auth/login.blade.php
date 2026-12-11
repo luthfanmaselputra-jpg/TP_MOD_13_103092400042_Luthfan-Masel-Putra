@@ -12,7 +12,6 @@
         .auth-card { background-color: #ffffff !important; color: #212529 !important; border: 1px solid #e5e7eb; border-radius: 12px; box-shadow: 0 4px 15px rgba(0, 0, 0, .05); }
         .form-control { background-color: #ffffff !important; color: #212529 !important; border: 1px solid #ced4da; }
         .brand-label { color: #0d6efd; font-size: .82rem; letter-spacing: .04em; }
-        .demo-box { background-color: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; }
     </style>
 </head>
 <body>
@@ -66,10 +65,6 @@
                         <button type="submit" class="btn btn-solid theme-primary w-100">Login</button>
                     </form>
 
-                    <div class="demo-box p-3 mt-4 mb-3 small">
-                        <div class="fw-semibold mb-1">Akun Demo</div>
-                        <div>Email: <code>luthfan@example.com</code> | Password: <code>password</code></div>
-                    </div>
 
                     <p class="text-center text-secondary small mb-0">
                         Belum punya akun?
